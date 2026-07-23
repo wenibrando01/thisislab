@@ -1,0 +1,12 @@
+{
+  "name": "riverside-staff-portal-lab",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable web app for an ethical hacking classroom lab.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

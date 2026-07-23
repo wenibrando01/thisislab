@@ -1,0 +1,13 @@
+services:
+  riverside-lab:
+    build: .
+    container_name: riverside-lab
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    # Basic guardrails so one lab container can't consume the whole VM
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 256M
